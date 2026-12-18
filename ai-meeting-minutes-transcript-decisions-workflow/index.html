@@ -1,0 +1,33 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生成AIで議事録を作る手順｜文字起こしから決定事項を確認する | あいラボ</title><meta name="description" content=""><link rel="canonical" href="https://ai-labo-ai.com/ai-meeting-minutes-transcript-decisions-workflow/">
+<meta property="og:type" content="article"><meta property="og:title" content="生成AIで議事録を作る手順｜文字起こしから決定事項を確認する | あいラボ"><meta property="og:url" content="https://ai-labo-ai.com/ai-meeting-minutes-transcript-decisions-workflow/"><meta property="og:site_name" content="あいラボ">
+<style>:root{--fg:#222;--bg:#fafafa;--link:#0b57d0;--hd:#0b57d0;--hdfg:#fff;--nt:#f1f1f1;--ac:#0b57d0;--h2bg:#f3f3f3;--bd:#e0e0e0;--card:#fff}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;color:var(--fg);background:var(--bg)}
+a{color:var(--link)}header.site{background:var(--hd);color:var(--hdfg);padding:14px 16px}header.site a{color:var(--hdfg);text-decoration:none;font-weight:700;font-size:1.2rem}
+header.site p{margin:2px 0 0;font-size:.8rem;opacity:.8}.notice{background:var(--nt);color:var(--fg);font-size:.8rem;padding:8px 16px;text-align:center}
+main{max-width:820px;margin:0 auto;padding:20px 16px 40px}article img{max-width:100%;height:auto}article iframe{max-width:100%}
+h1{font-size:1.6rem;line-height:1.4;margin:.2em 0 .3em}.date{font-size:.85rem;opacity:.7;margin-bottom:1.2em}
+article h2{border-left:5px solid var(--ac);padding:.3em .6em;background:var(--h2bg);font-size:1.3rem;margin-top:2em}
+article table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}article td,article th{border:1px solid var(--bd);padding:6px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:14px}.cards li{border:1px solid var(--bd);border-radius:8px;overflow:hidden;background:var(--card)}
+.cards a{display:flex;gap:12px;text-decoration:none;color:inherit;padding:10px}.cards img{width:120px;height:80px;object-fit:cover;flex:none;border-radius:4px}
+.cards .t{font-weight:700;line-height:1.5}.cards .d{font-size:.8rem;opacity:.7}.pager{display:flex;justify-content:space-between;margin-top:24px}
+footer.site{border-top:1px solid var(--bd);padding:20px 16px;text-align:center;font-size:.8rem;opacity:.8}</style></head><body>
+<header class="site"><a href="/">あいラボ</a><p>仕事で使える AI の知識と使い方</p></header><div class="notice">現在サイトを復旧中のため、一部の画像やページを表示できない場合があります。</div>
+<main><article><h1>生成AIで議事録を作る手順｜文字起こしから決定事項を確認する</h1><div class="date">2026-11-25</div><p><img src="/img/2263c8d48841e9e4.jpg" alt=""></p><p>会議の文字起こしを生成AIに渡すと、要点を短時間で整理できます。一方で、発言していない結論が補われたり、担当者や期限が取り違えられたりすることもあります。AIの出力を完成版とみなさず、元の記録と照合する工程を組み込むことが大切です。</p>
+<h2>議事録にする前の準備</h2>
+<p>まず、文字起こしから会議名、日時、参加者が分かる部分を確認します。聞き取りにくい箇所や固有名詞は、推測で補わず「要確認」と印を付けます。社外秘や個人情報を含む場合は、利用するAIサービスの保存・学習設定や社内ルールを確認し、必要に応じて伏せ字にします。</p>
+<p><img src="/img/52d09c50cb33e13c.jpg" alt=""></p><h2>出力形式を先に決める</h2>
+<p>「要約して」だけでは、必要な項目が抜けることがあります。会議の目的に合わせ、議題、主な意見、決定事項、未決事項、担当者、期限を指定します。発言にない内容を作らないこと、不明点は不明と記載することも明示しましょう。</p>
+<pre>以下の文字起こしを議事録案に整理してください。
+項目：議題／主な意見／決定事項／未決事項／担当者と期限。
+発言にない事実や合意を補わず、担当者・期限が不明な場合は「要確認」としてください。
+個人名や数値は原文の表記を維持してください。</pre>
+<p>このように出力の枠と制約を具体化すると、読み手が確認すべき箇所も見つけやすくなります。</p>{{inline_one}}
+<h2>決定事項とアクションを照合する</h2>
+<p>生成された議事録案では、特に「決定事項」「担当者」「期限」を原文と一つずつ照らします。意見の提案が決定として書かれていないか、検討中の内容が確定扱いになっていないかを確認してください。発言者が分かる記録なら、判断の根拠となる発言箇所もたどります。</p>
+<ul><li>合意された内容と、単なる案が区別されている</li><li>担当者名・金額・日付が原記録と一致している</li><li>未決事項が勝手に結論づけられていない</li><li>聞き取れない内容が推測で埋められていない</li></ul>
+<p>確認できない箇所は、議事録に断定形で残さず、参加者への確認事項として分けると安全です。</p>
+<p><img src="/img/88e3ab7b3200c57a.jpg" alt=""></p><h2>読みやすく整えて共有する</h2>
+<p>冗長な言い回しを整える場合も、発言の意味や温度感を変えないようにします。決定事項と次の行動は箇条書きにし、誰がいつまでに何をするのかを明確にします。最終版を共有する前に、社内の保存先や閲覧権限が適切かも確認しましょう。</p>{{inline_two}}
+<h2>まとめ</h2>
+<p>生成AIは文字起こしを議事録案へ整理する補助として活用できます。出力項目と「推測しない」条件を指定し、決定・担当・期限を元記録と照合することが要点です。確認できない箇所を明示し、人が最終版を確定する運用にすれば、作成の速さと記録の信頼性を両立しやすくなります。</p></article><p><a href="/">← あいラボ のトップへ</a></p></main><footer class="site">© 2026 あいラボ</footer></body></html>

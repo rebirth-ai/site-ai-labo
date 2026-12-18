@@ -1,0 +1,37 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生成AIで会議の議事録を整理する方法｜要点・決定事項・宿題を分ける | あいラボ</title><meta name="description" content=""><link rel="canonical" href="https://ai-labo-ai.com/ai-meeting-minutes-organize-actions/">
+<meta property="og:type" content="article"><meta property="og:title" content="生成AIで会議の議事録を整理する方法｜要点・決定事項・宿題を分ける | あいラボ"><meta property="og:url" content="https://ai-labo-ai.com/ai-meeting-minutes-organize-actions/"><meta property="og:site_name" content="あいラボ">
+<style>:root{--fg:#222;--bg:#fafafa;--link:#0b57d0;--hd:#0b57d0;--hdfg:#fff;--nt:#f1f1f1;--ac:#0b57d0;--h2bg:#f3f3f3;--bd:#e0e0e0;--card:#fff}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;color:var(--fg);background:var(--bg)}
+a{color:var(--link)}header.site{background:var(--hd);color:var(--hdfg);padding:14px 16px}header.site a{color:var(--hdfg);text-decoration:none;font-weight:700;font-size:1.2rem}
+header.site p{margin:2px 0 0;font-size:.8rem;opacity:.8}.notice{background:var(--nt);color:var(--fg);font-size:.8rem;padding:8px 16px;text-align:center}
+main{max-width:820px;margin:0 auto;padding:20px 16px 40px}article img{max-width:100%;height:auto}article iframe{max-width:100%}
+h1{font-size:1.6rem;line-height:1.4;margin:.2em 0 .3em}.date{font-size:.85rem;opacity:.7;margin-bottom:1.2em}
+article h2{border-left:5px solid var(--ac);padding:.3em .6em;background:var(--h2bg);font-size:1.3rem;margin-top:2em}
+article table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}article td,article th{border:1px solid var(--bd);padding:6px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:14px}.cards li{border:1px solid var(--bd);border-radius:8px;overflow:hidden;background:var(--card)}
+.cards a{display:flex;gap:12px;text-decoration:none;color:inherit;padding:10px}.cards img{width:120px;height:80px;object-fit:cover;flex:none;border-radius:4px}
+.cards .t{font-weight:700;line-height:1.5}.cards .d{font-size:.8rem;opacity:.7}.pager{display:flex;justify-content:space-between;margin-top:24px}
+footer.site{border-top:1px solid var(--bd);padding:20px 16px;text-align:center;font-size:.8rem;opacity:.8}</style></head><body>
+<header class="site"><a href="/">あいラボ</a><p>仕事で使える AI の知識と使い方</p></header><div class="notice">現在サイトを復旧中のため、一部の画像やページを表示できない場合があります。</div>
+<main><article><h1>生成AIで会議の議事録を整理する方法｜要点・決定事項・宿題を分ける</h1><div class="date">2026-12-01</div><p><img src="/img/1bf32250f8befb82.jpg" alt=""></p><p>会議のメモを読み返して議事録にまとめる作業は、発言の要点や決まったことを拾うのに時間がかかります。生成AIに整理を頼めば、箇条書きのメモから読みやすい案を作れます。ただし、発言にない決定や担当者を補ってしまう可能性があるため、出力は必ず確認しましょう。</p>
+<p>この記事では、会議メモを安全に整理する準備から、議事録案の作成、決定事項と宿題の確認、共有前の点検までを順に説明します。</p>
+<h2>入力前にメモと共有範囲を整理する</h2>
+<p>まず、議事録の読み手と用途を決めます。参加者への記録なのか、欠席者への共有なのかによって、必要な詳しさが変わります。発言メモ、会議の目的、日時、参加者、議題を分け、確かな情報と聞き取りに自信のない箇所を区別します。</p>
+<p>個人情報、顧客情報、未公開の計画を含む場合は、組織で利用が認められたAI環境かを確認します。入力が不要な機密情報は省き、必要なら固有名詞を仮名に置き換えます。音声の録音や文字起こしを使う場合も、参加者への案内や社内ルールに従ってください。</p>
+<p><img src="/img/f7ca89ae6a696922.jpg" alt=""></p><h2>議事録の形式を指定して依頼する</h2>
+<p>メモだけを渡すのではなく、出力の項目と守る条件を具体的に伝えます。決定と提案を混同しないこと、分からない箇所を推測で埋めないことを明記すると、確認しやすい案になります。</p>
+<pre><code>以下の会議メモを議事録案に整理してください。
+項目：会議の概要／議題ごとの要点／決定事項／未決事項／次の対応
+次の対応は「内容・担当者・期限」を分ける。
+メモにない事実は追加せず、不明点は［要確認］と記す。
+発言の要約と、確定した決定事項を区別する。
+社外共有向けではなく、参加者確認用の簡潔な案にする。</code></pre>
+<p>会議の目的や読み手に合わせて項目を調整し、メモを貼り付けて依頼します。{{inline_one}}</p>
+<h2>要点と決定事項を元メモに照らす</h2>
+<p>生成された文章を、元のメモと議題ごとに照合します。意見や検討案が「決定」と書かれていないか、条件や例外が落ちていないかを確認してください。日付、数値、名称、担当者などは特に注意して見ます。</p>
+<p>記録が曖昧なら、もっともらしい内容に直すのではなく、発言者や参加者に確認します。反対意見や未決事項も、議論の結論を誤解させない範囲で残します。必要に応じて「確認中」「次回に継続」と明記しましょう。</p>
+<p><img src="/img/ded4ea949149d5a6.jpg" alt=""></p><h2>宿題は担当者と期限を確認する</h2>
+<p>次の対応は、作業内容・担当者・期限を別々に確認できる形にします。会話中に担当や期限が決まっていないものをAIが補っていたら削除し、未定として扱います。依頼の粒度が大きすぎる場合は、実行できる単位に分けるか、会議参加者に確認します。</p>
+<p>共有前には、宛先、閲覧権限、添付ファイル、議事録に含める情報の範囲を点検します。社内限定の内容を広い相手へ送らないよう、共有先を実際に確認してください。{{inline_two}}</p>
+<h2>まとめ</h2>
+<p>生成AIは会議メモの整理を助けますが、決定や担当を確定する役割は担えません。用途と共有範囲を決めてから形式を指定し、要点・決定事項・宿題を元メモと照合します。不明点を確認し、共有先まで人が点検してから議事録を確定しましょう。</p></article><p><a href="/">← あいラボ のトップへ</a></p></main><footer class="site">© 2026 あいラボ</footer></body></html>

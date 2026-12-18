@@ -1,0 +1,28 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生成AIのプロンプトをチームで管理する方法｜版・変更理由・評価を残す | あいラボ</title><meta name="description" content=""><link rel="canonical" href="https://ai-labo-ai.com/generative-ai-prompt-version-management-team/">
+<meta property="og:type" content="article"><meta property="og:title" content="生成AIのプロンプトをチームで管理する方法｜版・変更理由・評価を残す | あいラボ"><meta property="og:url" content="https://ai-labo-ai.com/generative-ai-prompt-version-management-team/"><meta property="og:site_name" content="あいラボ">
+<style>:root{--fg:#222;--bg:#fafafa;--link:#0b57d0;--hd:#0b57d0;--hdfg:#fff;--nt:#f1f1f1;--ac:#0b57d0;--h2bg:#f3f3f3;--bd:#e0e0e0;--card:#fff}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;color:var(--fg);background:var(--bg)}
+a{color:var(--link)}header.site{background:var(--hd);color:var(--hdfg);padding:14px 16px}header.site a{color:var(--hdfg);text-decoration:none;font-weight:700;font-size:1.2rem}
+header.site p{margin:2px 0 0;font-size:.8rem;opacity:.8}.notice{background:var(--nt);color:var(--fg);font-size:.8rem;padding:8px 16px;text-align:center}
+main{max-width:820px;margin:0 auto;padding:20px 16px 40px}article img{max-width:100%;height:auto}article iframe{max-width:100%}
+h1{font-size:1.6rem;line-height:1.4;margin:.2em 0 .3em}.date{font-size:.85rem;opacity:.7;margin-bottom:1.2em}
+article h2{border-left:5px solid var(--ac);padding:.3em .6em;background:var(--h2bg);font-size:1.3rem;margin-top:2em}
+article table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}article td,article th{border:1px solid var(--bd);padding:6px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:14px}.cards li{border:1px solid var(--bd);border-radius:8px;overflow:hidden;background:var(--card)}
+.cards a{display:flex;gap:12px;text-decoration:none;color:inherit;padding:10px}.cards img{width:120px;height:80px;object-fit:cover;flex:none;border-radius:4px}
+.cards .t{font-weight:700;line-height:1.5}.cards .d{font-size:.8rem;opacity:.7}.pager{display:flex;justify-content:space-between;margin-top:24px}
+footer.site{border-top:1px solid var(--bd);padding:20px 16px;text-align:center;font-size:.8rem;opacity:.8}</style></head><body>
+<header class="site"><a href="/">あいラボ</a><p>仕事で使える AI の知識と使い方</p></header><div class="notice">現在サイトを復旧中のため、一部の画像やページを表示できない場合があります。</div>
+<main><article><h1>生成AIのプロンプトをチームで管理する方法｜版・変更理由・評価を残す</h1><div class="date">2026-11-26</div><p><img src="/img/3a7242d9c6958886.jpg" alt=""></p><p>生成AIの出力が担当者や日によって変わるとき、原因がモデルなのか、入力条件なのか、プロンプトの変更なのかを切り分けられないことがあります。チームで同じ業務に使うなら、プロンプトを「文章」ではなく、変更と評価の履歴を持つ業務資産として扱うと改善しやすくなります。</p>
+<h2>まず台帳に残す項目を決める</h2>
+<p>台帳には、用途、管理担当、プロンプト本文または保管場所、版番号、更新日、変更理由、利用するモデルや設定、評価結果を記録します。機密情報や顧客データはプロンプト例に含めず、必要なら安全な保管先への参照だけを置きます。誰が見ても、どの版を何の目的で使うのか分かる状態が目標です。</p>
+{{inline_one}}
+<p>プロンプト本文を共有文書に直接上書きするだけでは、以前の内容や変更理由が失われます。変更時は新しい版を作り、旧版を残したうえで、変更点を短く記録します。たとえば「出力項目を固定」「曖昧な入力は質問するよう変更」のように、狙いが伝わる表現にします。</p>
+<p><img src="/img/2991b4926425f224.jpg" alt=""></p><h2>変更前後を同じ条件で比べる</h2>
+<p>改訂の評価には、個人情報や秘密情報を含まない代表例を用意します。同じ入力を旧版と新版に与え、正確さ、必要項目の抜け、形式の守りやすさ、確認にかかった手間を同じ基準で見ます。良い例だけでなく、誤解しやすい入力や情報不足の例も含めると、意図しない悪化を見つけやすくなります。</p>
+{{inline_two}}
+<h2>採用条件と戻し方を決める</h2>
+<p>評価結果には、確認した人、日付、対象モデル・設定、気づいた制約を残します。新版を採用する条件をあらかじめ決め、条件に届かなければ旧版へ戻せるようにします。出力の確認が必要な業務では、プロンプト改善後も人の確認工程を省略しないでください。</p>
+<p><img src="/img/2a7edf3601b5672e.jpg" alt=""></p><h2>運用に合わせて台帳を育てる</h2>
+<p>最初から複雑な管理システムを作る必要はありません。共有表や既存の文書管理ツールで始め、利用頻度の高いプロンプトから履歴と評価を残します。利用者からの修正提案を受け付ける窓口と、定期的に見直す担当を決めると、個人の工夫をチームで再利用できます。</p>
+<p>版、変更理由、評価、戻し方をセットで記録すれば、プロンプトを安全に改善しながら、チームで使える知見として蓄積できます。</p></article><p><a href="/">← あいラボ のトップへ</a></p></main><footer class="site">© 2026 あいラボ</footer></body></html>

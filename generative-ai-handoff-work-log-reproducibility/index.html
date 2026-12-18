@@ -1,0 +1,24 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生成AIの回答を引き継げる作業記録にする方法｜再現条件と判断ログの残し方 | あいラボ</title><meta name="description" content=""><link rel="canonical" href="https://ai-labo-ai.com/generative-ai-handoff-work-log-reproducibility/">
+<meta property="og:type" content="article"><meta property="og:title" content="生成AIの回答を引き継げる作業記録にする方法｜再現条件と判断ログの残し方 | あいラボ"><meta property="og:url" content="https://ai-labo-ai.com/generative-ai-handoff-work-log-reproducibility/"><meta property="og:site_name" content="あいラボ">
+<style>:root{--fg:#222;--bg:#fafafa;--link:#0b57d0;--hd:#0b57d0;--hdfg:#fff;--nt:#f1f1f1;--ac:#0b57d0;--h2bg:#f3f3f3;--bd:#e0e0e0;--card:#fff}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;color:var(--fg);background:var(--bg)}
+a{color:var(--link)}header.site{background:var(--hd);color:var(--hdfg);padding:14px 16px}header.site a{color:var(--hdfg);text-decoration:none;font-weight:700;font-size:1.2rem}
+header.site p{margin:2px 0 0;font-size:.8rem;opacity:.8}.notice{background:var(--nt);color:var(--fg);font-size:.8rem;padding:8px 16px;text-align:center}
+main{max-width:820px;margin:0 auto;padding:20px 16px 40px}article img{max-width:100%;height:auto}article iframe{max-width:100%}
+h1{font-size:1.6rem;line-height:1.4;margin:.2em 0 .3em}.date{font-size:.85rem;opacity:.7;margin-bottom:1.2em}
+article h2{border-left:5px solid var(--ac);padding:.3em .6em;background:var(--h2bg);font-size:1.3rem;margin-top:2em}
+article table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}article td,article th{border:1px solid var(--bd);padding:6px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:14px}.cards li{border:1px solid var(--bd);border-radius:8px;overflow:hidden;background:var(--card)}
+.cards a{display:flex;gap:12px;text-decoration:none;color:inherit;padding:10px}.cards img{width:120px;height:80px;object-fit:cover;flex:none;border-radius:4px}
+.cards .t{font-weight:700;line-height:1.5}.cards .d{font-size:.8rem;opacity:.7}.pager{display:flex;justify-content:space-between;margin-top:24px}
+footer.site{border-top:1px solid var(--bd);padding:20px 16px;text-align:center;font-size:.8rem;opacity:.8}</style></head><body>
+<header class="site"><a href="/">あいラボ</a><p>仕事で使える AI の知識と使い方</p></header><div class="notice">現在サイトを復旧中のため、一部の画像やページを表示できない場合があります。</div>
+<main><article><h1>生成AIの回答を引き継げる作業記録にする方法｜再現条件と判断ログの残し方</h1><div class="date">2026-11-29</div><p><img src="/img/3c56267cf62c83dd.jpg" alt=""></p><p>生成AIの回答を業務で使ったあと、「どんな指示を出したのか」「どこを人が直したのか」が分からず、同じ作業を再現できないことがあります。担当者が変わるたびに説明し直す状態を防ぐには、回答だけでなく、再確認に必要な条件と判断の記録を一緒に残すことが大切です。</p>
+<h2>引き継ぎ記録に残す5項目</h2><ol><li><strong>目的：</strong>何を達成するための作業か。</li><li><strong>入力：</strong>参照した資料の名称・版・更新日。機密情報は必要に応じて伏せます。</li><li><strong>実行条件：</strong>利用したAIサービスやモデル、指示文、設定。再現に不要な秘密情報は記録しません。</li><li><strong>出力と変更：</strong>採用した回答、担当者が修正した箇所、採用しなかった案。</li><li><strong>確認と未完了：</strong>照合した根拠、確認者、確認日、未確認事項と次の担当。</li></ol>
+<p>記録の流れを簡潔にそろえると、あとから第三者が確認しやすくなります。</p>{{inline_one}}
+<p><img src="/img/05f7f8a80ebd5194.jpg" alt=""></p><h2>作業記録を作る手順</h2><h3>1. 作業単位で記録を分ける</h3><p>案件名だけでなく、日付や作業番号を付け、別の依頼と混ざらないようにします。元資料の保存場所や版も記載し、権限のない人へ共有しない運用にします。</p>
+<h3>2. 指示文と出力を対応づける</h3><p>指示文は実際に使った版を保存し、変更した場合は差分や変更理由を残します。出力は全文を保存する必要があるかを業務ルールに沿って判断し、要点だけで足りる場合は要約と参照先を記録します。</p>
+<h3>3. 人の確認を独立して記録する</h3><p>AIの回答をそのまま「確認済み」とせず、担当者がどの資料や数値と照合したかを書きます。確認できなかった点は空欄にせず「未確認」とし、判断が必要な人と期限を明示します。</p>
+<h3>4. 次の担当者が再開できる形にする</h3><p>次の一手を具体的な動詞で書きます。「続きの確認」ではなく、「規程の第○版と回答の条件を照合する」のように、対象と作業が分かる表現にします。</p>{{inline_two}}
+<h2>共有前のチェック</h2><ul><li>入力資料の版と参照箇所が特定できる</li><li>指示文・出力・人の修正が区別されている</li><li>確認済みと未確認の範囲が明確</li><li>次の担当者と具体的な作業が書かれている</li><li>個人情報、認証情報、不要な機密データを含めていない</li></ul>
+<p><img src="/img/2fc4ca63bcd1cfe0.jpg" alt=""></p><h2>まとめ</h2><p>引き継ぎに必要なのは、AIの回答だけではありません。目的、入力の版、実行条件、人の変更、確認結果、未完了の作業を一つの記録に結びつけることで、担当者が変わっても安全に検証を続けられます。まずは繰り返し発生する作業を一つ選び、記録項目をそろえるところから始めてみてください。</p></article><p><a href="/">← あいラボ のトップへ</a></p></main><footer class="site">© 2026 あいラボ</footer></body></html>

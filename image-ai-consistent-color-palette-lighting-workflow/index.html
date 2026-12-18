@@ -1,0 +1,33 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>画像生成AIで複数枚の色味をそろえる方法｜光源・配色・比較手順 | あいラボ</title><meta name="description" content=""><link rel="canonical" href="https://ai-labo-ai.com/image-ai-consistent-color-palette-lighting-workflow/">
+<meta property="og:type" content="article"><meta property="og:title" content="画像生成AIで複数枚の色味をそろえる方法｜光源・配色・比較手順 | あいラボ"><meta property="og:url" content="https://ai-labo-ai.com/image-ai-consistent-color-palette-lighting-workflow/"><meta property="og:site_name" content="あいラボ">
+<style>:root{--fg:#222;--bg:#fafafa;--link:#0b57d0;--hd:#0b57d0;--hdfg:#fff;--nt:#f1f1f1;--ac:#0b57d0;--h2bg:#f3f3f3;--bd:#e0e0e0;--card:#fff}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;color:var(--fg);background:var(--bg)}
+a{color:var(--link)}header.site{background:var(--hd);color:var(--hdfg);padding:14px 16px}header.site a{color:var(--hdfg);text-decoration:none;font-weight:700;font-size:1.2rem}
+header.site p{margin:2px 0 0;font-size:.8rem;opacity:.8}.notice{background:var(--nt);color:var(--fg);font-size:.8rem;padding:8px 16px;text-align:center}
+main{max-width:820px;margin:0 auto;padding:20px 16px 40px}article img{max-width:100%;height:auto}article iframe{max-width:100%}
+h1{font-size:1.6rem;line-height:1.4;margin:.2em 0 .3em}.date{font-size:.85rem;opacity:.7;margin-bottom:1.2em}
+article h2{border-left:5px solid var(--ac);padding:.3em .6em;background:var(--h2bg);font-size:1.3rem;margin-top:2em}
+article table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}article td,article th{border:1px solid var(--bd);padding:6px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:14px}.cards li{border:1px solid var(--bd);border-radius:8px;overflow:hidden;background:var(--card)}
+.cards a{display:flex;gap:12px;text-decoration:none;color:inherit;padding:10px}.cards img{width:120px;height:80px;object-fit:cover;flex:none;border-radius:4px}
+.cards .t{font-weight:700;line-height:1.5}.cards .d{font-size:.8rem;opacity:.7}.pager{display:flex;justify-content:space-between;margin-top:24px}
+footer.site{border-top:1px solid var(--bd);padding:20px 16px;text-align:center;font-size:.8rem;opacity:.8}</style></head><body>
+<header class="site"><a href="/">あいラボ</a><p>仕事で使える AI の知識と使い方</p></header><div class="notice">現在サイトを復旧中のため、一部の画像やページを表示できない場合があります。</div>
+<main><article><h1>画像生成AIで複数枚の色味をそろえる方法｜光源・配色・比較手順</h1><div class="date">2026-11-25</div><p><img src="/img/7eec0465bb1286e8.jpg" alt=""></p><p>画像生成AIで同じ企画の画像を何枚か作ると、構図はそろっていても色味だけが違って見えることがあります。原因を「色指定が弱い」と決めつけず、光源、背景、色の面積、生成条件を分けて見直すと、修正点を絞れます。</p>
+<h2>色味がそろわない主な理由</h2>
+<p>色の印象は、色名だけで決まりません。光の色や向き、背景との対比、画面内で大きく占める色が変われば、同じ「青い」指定でも仕上がりは異なります。また、画像ごとに時間帯や素材感まで変えると、色の差が強調されます。</p>
+<p><img src="/img/e587d99e66b39e32.jpg" alt=""></p><h2>先に固定する条件</h2>
+<ul><li><strong>光源：</strong>「曇天の拡散光」「左からの柔らかな昼光」など、色温度と方向を決める。</li><li><strong>基調色：</strong>主役色と補助色を少数に絞り、「青緑を主役、生成りを背景」のように役割を指定する。</li><li><strong>背景と素材：</strong>背景の明るさや素材感をそろえ、反射色が大きく変わらないようにする。</li><li><strong>変える要素：</strong>各画像で変えるのは被写体や構図など、比較したい項目に限定する。</li></ul>
+<p>色名をたくさん並べるより、「画面の大部分は低彩度の青緑、差し色は小さな琥珀色」のように面積と役割を伝えるほうが意図を共有しやすくなります。数値カラーコードへの対応はモデルや機能で異なるため、必ずしも厳密な色指定になるとは限りません。</p>
+<h2>シリーズ用プロンプトの組み立て例</h2>
+<p>共通部分と画像ごとの差分を分けて管理します。</p>
+<pre>共通：落ち着いた青緑と生成りの配色。曇天の柔らかな拡散光。背景は低彩度で、差し色は控えめ。
+今回の画像：窓辺に置かれた観葉植物を斜め前から見る。葉の形を主役にする。</pre>
+<p>次の画像では「今回の画像」だけを入れ替え、光源や基調色の文章は維持します。特定サービスにseedや参照画像の固定機能がある場合は、利用条件を確認したうえで併用すると比較しやすくなります。</p>
+<p><img src="/img/d7901f2cdf344615.jpg" alt=""></p><h2>出力を並べて確認する</h2>
+<p>一枚ずつ開いて判断すると、直前に見た画像の印象に引っ張られます。出力を同じ大きさで横に並べ、明るさ、色相、彩度を順に見ます。まず全体の明るさ、次に主役色、最後に差し色を比べ、違いが見つかった項目だけをプロンプトで調整しましょう。</p>{{inline_one}}
+<h2>崩れたときの直し方</h2>
+<p>色が暖かく寄った場合は、光源の指定が曖昧でないか確認します。全体が派手になった場合は、彩度を下げる指示だけを追加し、色相まで同時に変えないようにします。背景だけが違って見える場合は、背景色と明るさを独立して指定します。一度に複数の条件を変えると、どの修正が効いたのか分からなくなります。</p>
+<p>色を後処理で調整する場合も、元画像を残し、調整前後を同じ表示環境で比較してください。画面や印刷の色再現には差があるため、生成時の指定だけで完全一致を保証することはできません。</p>{{inline_two}}
+<h2>まとめ</h2>
+<p>複数枚の色味をそろえるには、基調色の名前だけでなく、光源、背景、色の面積を共通条件として管理します。画像ごとに変える要素を限定し、出力を並べて差を一項目ずつ直すのが実用的です。共通プロンプトをテンプレート化しておけば、シリーズ制作でも再現しやすくなります。</p></article><p><a href="/">← あいラボ のトップへ</a></p></main><footer class="site">© 2026 あいラボ</footer></body></html>

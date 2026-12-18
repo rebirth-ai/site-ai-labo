@@ -1,0 +1,33 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生成AIで社内FAQを作る方法｜回答の根拠と更新日を管理する | あいラボ</title><meta name="description" content=""><link rel="canonical" href="https://ai-labo-ai.com/generative-ai-internal-faq-source-update-management/">
+<meta property="og:type" content="article"><meta property="og:title" content="生成AIで社内FAQを作る方法｜回答の根拠と更新日を管理する | あいラボ"><meta property="og:url" content="https://ai-labo-ai.com/generative-ai-internal-faq-source-update-management/"><meta property="og:site_name" content="あいラボ">
+<style>:root{--fg:#222;--bg:#fafafa;--link:#0b57d0;--hd:#0b57d0;--hdfg:#fff;--nt:#f1f1f1;--ac:#0b57d0;--h2bg:#f3f3f3;--bd:#e0e0e0;--card:#fff}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;color:var(--fg);background:var(--bg)}
+a{color:var(--link)}header.site{background:var(--hd);color:var(--hdfg);padding:14px 16px}header.site a{color:var(--hdfg);text-decoration:none;font-weight:700;font-size:1.2rem}
+header.site p{margin:2px 0 0;font-size:.8rem;opacity:.8}.notice{background:var(--nt);color:var(--fg);font-size:.8rem;padding:8px 16px;text-align:center}
+main{max-width:820px;margin:0 auto;padding:20px 16px 40px}article img{max-width:100%;height:auto}article iframe{max-width:100%}
+h1{font-size:1.6rem;line-height:1.4;margin:.2em 0 .3em}.date{font-size:.85rem;opacity:.7;margin-bottom:1.2em}
+article h2{border-left:5px solid var(--ac);padding:.3em .6em;background:var(--h2bg);font-size:1.3rem;margin-top:2em}
+article table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}article td,article th{border:1px solid var(--bd);padding:6px}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:14px}.cards li{border:1px solid var(--bd);border-radius:8px;overflow:hidden;background:var(--card)}
+.cards a{display:flex;gap:12px;text-decoration:none;color:inherit;padding:10px}.cards img{width:120px;height:80px;object-fit:cover;flex:none;border-radius:4px}
+.cards .t{font-weight:700;line-height:1.5}.cards .d{font-size:.8rem;opacity:.7}.pager{display:flex;justify-content:space-between;margin-top:24px}
+footer.site{border-top:1px solid var(--bd);padding:20px 16px;text-align:center;font-size:.8rem;opacity:.8}</style></head><body>
+<header class="site"><a href="/">あいラボ</a><p>仕事で使える AI の知識と使い方</p></header><div class="notice">現在サイトを復旧中のため、一部の画像やページを表示できない場合があります。</div>
+<main><article><h1>生成AIで社内FAQを作る方法｜回答の根拠と更新日を管理する</h1><div class="date">2026-11-25</div><p><img src="/img/72b667e85556101a.jpg" alt=""></p><p>社内の問い合わせ対応では、同じ質問への回答をFAQにまとめると、必要な情報を探しやすくなります。生成AIを使えば規程や手順書から質問と回答の案を作れますが、もっともらしい誤りや古い内容が混ざる可能性があります。公開前の原文確認と、公開後の更新管理を前提に進めましょう。</p>
+<h2>FAQの対象資料を決める</h2>
+<p>最初に、対象にする規程・マニュアルと、その最新版が置かれている場所を確認します。改定前の資料や個人メモが混ざると、回答の根拠が曖昧になります。社内限定情報をAIに入力する場合は、利用サービスの設定と社内ルールに沿って扱い、不要な個人情報や機密情報は入力しないようにします。</p>
+<p><img src="/img/7bce14dfe5145df6.jpg" alt=""></p><h2>質問と回答の案を作る</h2>
+<p>資料を一度に要約させるのではなく、対象範囲と出力項目を指定してFAQ案を作ります。根拠箇所を示すこと、不明点を推測で埋めないこと、資料に記載がない場合は「記載なし」とすることを指示します。</p>
+<pre>次の社内資料だけを根拠に、問い合わせFAQの案を作成してください。
+各項目に「質問」「回答案」「根拠となる見出しまたは該当箇所」を記載してください。
+資料にないルールは推測せず「資料に記載なし・担当部署へ確認」としてください。
+対象範囲外の内容や個人情報は追加しないでください。</pre>
+<p>回答の長さや対象読者も指定すると、従業員が実際に使いやすい案に整えやすくなります。</p>{{inline_one}}
+<h2>回答を原文と照合する</h2>
+<p>担当者はFAQ案の回答を一つずつ原資料と照らし、条件、例外、金額、期限などが正しく反映されているか確認します。根拠として挙げられた見出しが実在するか、回答がその記載の範囲を超えていないかも見ます。判断が必要な内容は、資料作成部署や制度の担当者に確認してから確定します。</p>
+<ul><li>回答の根拠となる最新版の資料を特定できる</li><li>適用条件や例外が抜け落ちていない</li><li>資料にない内容を断定していない</li><li>質問者が次に取る行動が分かる</li></ul>
+<p>根拠が確認できない案は公開せず、確認待ちとして分けておくと、誤った案内の流通を防げます。</p>
+<p><img src="/img/72f30c6ebb22bb78.jpg" alt=""></p><h2>担当者と更新日を記録する</h2>
+<p>FAQには、内容の担当部署、確認日、参照資料の版や更新日を記録します。規程改定や業務変更があったときに、どの項目を見直すべきか分かるようにするためです。定期確認の間隔を決め、リンク切れや担当変更も合わせて点検しましょう。</p>{{inline_two}}
+<h2>まとめ</h2>
+<p>生成AIは社内FAQの質問・回答案を整える補助として使えます。対象資料を限定し、回答の根拠を付けさせたうえで、人が原文と照合して確定することが重要です。担当者・参照資料・確認日を記録して更新を続ければ、FAQを実務で使える情報として保ちやすくなります。</p></article><p><a href="/">← あいラボ のトップへ</a></p></main><footer class="site">© 2026 あいラボ</footer></body></html>
